@@ -1,0 +1,27 @@
+[package]
+name = "perf-audit-rs"
+version = "0.1.0"
+edition = "2021"
+authors = ["eentost"]
+description = "High-performance analysis and security audit tools for engineers"
+license = "MIT"
+
+[dependencies]
+clap = { version = "4.4", features = ["derive"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+chrono = "0.4"
+regex = "1.10"
+walkdir = "2.4"
+sha2 = "0.10"
+rayon = "1.7"
+anyhow = "1.0"
+thiserror = "1.0"
+log = "0.4"
+env_logger = "0.11"
+colored = "2.1"
+tabulate-rs = "0.1"
+
+[[bin]]
+name = "perf-audit"
+path = "src/main.rs"
